@@ -1,11 +1,21 @@
-# IPL Moneyball
+# IPL MONEYBALL
 ## Auction Intelligence & Franchise Performance Analysis (2008–2026)
 
-A MySQL-based data analytics project exploring IPL auction transactions, franchise spending, player acquisition patterns, bidding premiums and auction outcomes.
+An end-to-end SQL and data analytics project analyzing historical Indian Premier League (IPL) auction transactions, franchise spending, player acquisition patterns, bidding premiums, and auction outcomes.
+
+**Live Dashboard:** [Explore IPL MONEYBALL](https://ipl-moneyball-ckejwrggrgmsurrzmrwyju.streamlit.app/)
+
+**GitHub Repository:** [Akshitha133/ipl-moneyball](https://github.com/Akshitha133/ipl-moneyball)
+
+---
 
 ## Project Overview
 
-This project analyzes historical IPL auction data and the December 2026 auction for the 2027 IPL season.
+IPL MONEYBALL transforms historical IPL auction transaction data into actionable analytical insights using MySQL, SQL, Python, and Streamlit.
+
+The project covers auction activity from 2008 to 2026, including the December 2026 auction for the 2027 IPL season.
+
+It combines structured SQL analysis with an interactive dashboard to explore franchise spending, player purchases, auction trends, and player acquisition patterns.
 
 ## Dataset Overview
 
@@ -19,18 +29,31 @@ This project analyzes historical IPL auction data and the December 2026 auction 
 | Unverified records | 37 |
 | Verification coverage | 97.36% |
 
+## Interactive Dashboard
+
+The project includes a deployed Streamlit dashboard connected to a cloud-hosted MySQL-compatible database.
+
+### Dashboard Sections
+
+1. **Auction Overview** – Key auction metrics, transaction summaries, and historical trends.
+2. **Franchise Analysis** – Franchise spending comparisons and acquisition summaries.
+3. **Player Analysis** – Player acquisition and auction price analysis.
+4. **Auction Insights** – Deeper auction trends and spending patterns.
+
+**Explore the dashboard:** https://ipl-moneyball-ckejwrggrgmsurrzmrwyju.streamlit.app/
+
 ## Key Analysis Areas
 
-1. Historical franchise spending.
-2. Franchise spending comparisons.
-3. Player acquisition and auction price analysis.
-4. Indian vs overseas player spending.
-5. Bidding premiums and price multiples.
-6. Repeated unsold player patterns.
-7. Player identity resolution.
-8. IPL 2027 auction analysis.
+- Historical franchise spending.
+- Franchise spending comparisons.
+- Player acquisition and auction price analysis.
+- Indian vs overseas player spending.
+- Bidding premiums and price multiples.
+- Repeated unsold player patterns.
+- Player identity resolution.
+- IPL 2027 auction analysis.
 
-## Selected Findings
+## Selected Analytical Findings
 
 ### IPL 2027 Auction
 
@@ -70,48 +93,70 @@ Retained and traded amounts are excluded from fresh auction spending.
 - Currency-aware calculations
 - Data validation
 
-## Project Structure
-
-- data/ — Raw, cleaned and supporting CSV datasets.
-- sql/ — Complete 20-section SQL analysis.
-- documentation/ — Data sources, data dictionary and validation reports.
-- dashboard/ — Dashboard development.
-- README.md — Project overview.
-
-## Data Quality
+## Data Quality and Validation
 
 - 5,652 cleaned transaction records.
 - 97.36% verification coverage.
 - 36 replacement INR price rows corrected.
-- Missing prices remain NULL, not zero.
+- Missing prices remain NULL rather than being treated as zero.
 - INR and USD totals are analyzed separately.
 - Unresolved identity and source-quality issues are documented.
 
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| MySQL | Relational database |
+| TiDB Cloud | Cloud database hosting |
+| SQL | Data analysis and querying |
+| Python | Dashboard development and data processing |
+| Streamlit | Interactive dashboard |
+| Pandas | Data manipulation |
+| Plotly | Interactive visualizations |
+| Git & GitHub | Version control and project hosting |
+| Streamlit Community Cloud | Dashboard deployment |
+
+## Project Structure
+
+```text
+ipl-moneyball/
+│
+├── data/
+│   └── Raw, cleaned and supporting CSV datasets
+│
+├── sql/
+│   └── Complete 20-section SQL analysis
+│
+├── documentation/
+│   └── Data sources, data dictionary and validation reports
+│
+├── dashboard/
+│   ├── app.py
+│   ├── db_connection.py
+│   └── requirements.txt
+│
+└── README.md
+```
+
 ## Scope and Limitations
 
-This project analyzes auction transactions and spending patterns. It does not evaluate actual IPL match performance or establish player value using on-field statistics.
+This project focuses on auction transactions, spending patterns, and player acquisition trends. It does not evaluate actual IPL match performance or establish player value using on-field statistics.
 
 The IPL 2027 analysis concerns auction activity in December 2026, not 2027 match performance.
-
-## Tools Used
-
-- MySQL
-- SQL
-- CSV
-- Markdown
 
 ## Project Status
 
 - [x] Data preparation and cleaning
 - [x] Player identity review
 - [x] Data validation
-- [x] SQL analysis
-- [x] Final SQL execution
+- [x] SQL analysis and execution
 - [x] Documentation
-- [x] README
-- [ ] Interactive dashboard
-- [ ] Final portfolio presentation
+- [x] Interactive dashboard development
+- [x] Cloud database integration
+- [x] Streamlit deployment
+- [x] Live dashboard verification
+- [x] README documentation
 
 ---
 
-**Focus:** SQL | Data Analytics | IPL Auction Intelligence
+**Focus Areas:** SQL | Data Analytics | Database Management | Business Intelligence | Data Visualization
