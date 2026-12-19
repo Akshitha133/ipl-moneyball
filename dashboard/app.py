@@ -333,6 +333,135 @@ with overview:
     else:
         st.info("No spending data available.")
 
+# ==================================================
+# TAB 2: FRANCHISE ANALYSIS
+# ==================================================
+
+with franchise:
+
+    st.header("Franchise Performance Analysis")
+
+    currency_choice = st.selectbox(
+        "Select Currency",
+        ["INR", "USD"],
+        key="franchise_currency"
+    )
+
+    franchise_query = """
+        SELECT
+            COALESCE(t.team_name, a.team_code, 'Unknown') AS franchise_name,
+            a.currency,
+            COUNT(*) AS total_purchases,
+            COUNT(DISTINCT a.player_id) AS unique_players,
+            SUM(a.final_price) AS total_spending
+
+        FROM auction_transactions a
+
+        LEFT JOIN teams t
+            ON a.team_code = t.team_code
+
+        WHERE a.player_status = 'SOLD'
+          AND a.final_price IS NOT NULL
+          AND a.currency = :currency
+          AND a.auction_year BETWEEN :year_start AND :year_end
+
+        GROUP BY
+            COALESCE(t.team_name, a.team_code, 'Unknown'),
+            a.currency
+
+        ORDER BY total_spending DESC
+    """
+
+    franchise_params = {
+        **params,
+        "currency": currency_choice
+    }
+
+    franchise_data = run_query(
+        franchise_query,
+        franchise_params
+    )
+
+    if not franchise_data.empty:
+
+        if currency_choice == "INR":
+            franchise_data["display_spending"] = (
+                franchise_data["total_spending"].astype(float)
+                / 10_000_000
+            )
+            spending_label = "Auction Spending (₹ Crores)"
+
+        else:
+            franchise_data["display_spending"] = (
+                franchise_data["total_spending"].astype(float)
+                / 1_000_000
+            )
+            spending_label = "Auction Spending (USD Millions)"
+
+        st.subheader("Franchise Auction Spending")
+
+        fig = px.bar(
+            franchise_data.sort_values("display_spending"),
+            x="display_spending",
+            y="franchise_name",
+            orientation="h",
+            text="display_spending",
+            title="Total Auction Spending by Franchise",
+            labels={
+                "display_spending": spending_label,
+                "franchise_name": "Franchise"
+            }
+        )
+
+        fig.update_layout(
+            height=550,
+            yaxis_title="Franchise",
+            xaxis_title=spending_label,
+            showlegend=False
+        )
+
+        st.plotly_chart(fig, use_container_width=True)
+
+        st.divider()
+
+        st.subheader("Franchise Spending Summary")
+
+        display_data = franchise_data.copy()
+
+        if currency_choice == "INR":
+            display_data["total_spending"] = (
+                display_data["display_spending"]
+                .map(lambda x: f"₹{x:,.2f} Cr")
+            )
+        else:
+            display_data["total_spending"] = (
+                display_data["display_spending"]
+                .map(lambda x: f"${x:,.2f} Million")
+            )
+
+        display_data = display_data.rename(columns={
+            "franchise_name": "Franchise",
+            "total_purchases": "Players Purchased",
+            "unique_players": "Unique Players",
+            "total_spending": "Total Spending"
+        })
+
+        st.dataframe(
+            display_data[
+                [
+                    "Franchise",
+                    "Players Purchased",
+                    "Unique Players",
+                    "Total Spending"
+                ]
+            ],
+            use_container_width=True,
+            hide_index=True
+        )
+
+    else:
+        st.info("No franchise auction data available for the selected filters.")
+
 
 # ==================================================
 # TAB 3: PLAYER ANALYSIS
