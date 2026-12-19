@@ -1,0 +1,59 @@
+player_id,canonical_name,alias_name,source_context,is_homonym_group,disambiguation_note
+IPL_P0105,Allah Ghazanfar,AM Ghazanfar,IPLT20 / News archives,False,Initials variant
+IPL_P0105,Allah Ghazanfar,Allah Mohammad Ghazanfar,Wikipedia 2025 Withdrawn table,False,Full name variant
+IPL_P0119,Amit Mishra,Amit Mishra,Homonym group (INDIA_LEG_SPINNER),True,Distinct cricketer disambiguated as INDIA_LEG_SPINNER
+IPL_P0120,Amit Mishra,Amit Mishra,Homonym group (UP_FAST_BOWLER),True,Distinct cricketer disambiguated as UP_FAST_BOWLER
+IPL_P0195,Arshad Khan,Mohd Arshad Khan,Raw CSV 2022 / Wikipedia,False,Honorific prefix variant
+IPL_P0195,Arshad Khan,Mohd. Arshad Khan,IPLT20 JSON,False,Dotted prefix variant
+IPL_P0216,Ashok Dinda,Ashoke Dinda,Wikipedia 2008,False,Alternate transliteration
+IPL_P0236,Auqib Nabi,Auqib Dar,Official IPLT20 2026 JSON,False,Official IPLT20 short surname form
+IPL_P0236,Auqib Nabi,Auqib Nabi Dar,Raw Tracker CSV 2026,False,Full surname form
+IPL_P0245,Axar Patel,Akshar Patel,Wikipedia 2014,False,Alternate transliteration
+IPL_P0306,BR Sharath,B.R. Sharath,Wikipedia 2024,False,Dotted initials
+IPL_P0329,Chama Milind,Chama V Milind,Raw CSV 2015,False,Middle initial variant
+IPL_P0354,Chris Morris,Christopher Morris,Official IPLT20 2021 JSON,False,Full given name
+IPL_P0363,Colin de Grandhomme,Colin De Grandhomme,Wikipedia,False,Capitalization variant
+IPL_P0372,D'Arcy Short,Darcy Short,Wikipedia / IPLT20,False,Apostrophe punctuation variant
+IPL_P0489,Faf du Plessis,Francois du Plessis,Wikipedia 2011 Sold table,False,Earlier formal name variant
+IPL_P0547,Hari Nishanth,C Hari Nishaanth,Official IPLT20 2021 JSON,False,Initial + double-a spelling
+IPL_P0547,Hari Nishanth,Hari Nishanth,Raw Tracker CSV 2021,False,Standard spelling
+IPL_P0708,JP Duminy,Jean-Paul Duminy,Wikipedia 2018,False,Full given name
+IPL_P0749,KC Cariappa,K C Cariappa,Wikipedia 2019,False,Spaced initials
+IPL_P0749,KC Cariappa,K.C. Cariappa,IPLT20 / Wikipedia,False,Dotted initials
+IPL_P0771,KL Rahul,K L Rahul,Raw CSV / Wikipedia,False,Initial spacing variant
+IPL_P0771,KL Rahul,Lokesh Rahul,Wikipedia 2013 Signings table,False,Full first name variant
+IPL_P0773,KM Asif,K.M. Asif,IPLT20 / Wikipedia,False,Dotted initials
+IPL_P0781,Krishnappa Gowtham,K. Gowtham,Wikipedia / IPLT20,False,Initial prefix variant
+IPL_P0784,KS Bharat,K. S. Bharat,IPLT20 / Wikipedia,False,Dotted initials
+IPL_P0791,Kumar Kartikeya,Kumar Kartikeya Singh,Wikipedia 2022 Replacement table,False,Full surname variant
+IPL_P0816,Lalit Yadav,Lalit Yadav,Homonym group (DELHI_ALLROUNDER),True,Distinct cricketer disambiguated as DELHI_ALLROUNDER
+IPL_P0817,Lalit Yadav,Lalit Yadav,Homonym group (VIDARBHA_2024_AUCTION),True,Distinct cricketer disambiguated as VIDARBHA_2024_AUCTION
+IPL_P0973,Mohammad Kaif,Mohammad Kaif,Homonym group (ALLROUNDER_2024_AUCTION),True,Distinct cricketer disambiguated as ALLROUNDER_2024_AUCTION
+IPL_P0974,Mohammad Kaif,Mohammad Kaif,Homonym group (INDIA_SENIOR_BATTER),True,Distinct cricketer disambiguated as INDIA_SENIOR_BATTER
+IPL_P0980,Mohammed Azharuddeen,Mohammed Azharudeen,IPLT20 JSON,False,Transliteration variant
+IPL_P0982,Mohammed Kaif,Mohammed Kaif,Homonym group (BENGAL_BOWLER),True,Distinct cricketer disambiguated as BENGAL_BOWLER
+IPL_P0983,Mohammed Shami,Mohammad Shami,IPLT20 2026-2027 JSON,False,Transliteration variant
+IPL_P0984,Mohammed Siraj,Mohammad Siraj,Wikipedia / IPLT20,False,Transliteration variant
+IPL_P1007,MS Dhoni,Mahendra Singh Dhoni,"Wikipedia 2011, 2014, 2016, 2019",False,Full given name variant
+IPL_P1012,Mujeeb Ur Rahman,Mujeeb Zadran,Official IPLT20 2021 JSON,False,Earlier IPLT20 surname
+IPL_P1205,Quinton de Kock,Quinton De Kock,Wikipedia,False,Capitalization variant
+IPL_P1233,Raj Angad Bawa,Rajangad Bawa,Official IPLT20 2027 JSON,False,Spaced vs concatenated given name
+IPL_P1263,Rasikh Salam,Rasikh Dar,IPLT20 2025 JSON,False,Alternate surname
+IPL_P1264,Rassie van der Dussen,Rassie Van Der Dussen,Wikipedia,False,Capitalization variant
+IPL_P1278,Ravichandran Ashwin,R Ashwin,Wikipedia / Match summaries,False,Initial variant
+IPL_P1322,Rohit Sharma,Rohit Sharma,Homonym group (INDIA_MI_CAPTAIN),True,Distinct cricketer disambiguated as INDIA_MI_CAPTAIN
+IPL_P1323,Rohit Sharma,Rohit Sharma,Homonym group (UNCAPPED_2021_AUCTION),True,Distinct cricketer disambiguated as UNCAPPED_2021_AUCTION
+IPL_P1334,RP Singh,R. P. Singh,Wikipedia 2013,False,Dotted initials
+IPL_P1335,RS Ambrish,R.S. Ambrish,Wikipedia 2026,False,Dotted initials
+IPL_P1345,Ryan ten Doeschate,Ryan Ten Doeschate,Wikipedia,False,Capitalization variant
+IPL_P1374,Sai Kishore,R. Sai Kishore,Official IPLT20 2025 JSON,False,Initial prefix variant
+IPL_P1375,Sai Sudharsan,B. Sai Sudharsan,Official IPLT20 JSON,False,Initial prefix variant
+IPL_P1462,Shashank Singh,Shashank Singh,Homonym group (BENGAL_2024_AUCTION),True,Distinct cricketer disambiguated as BENGAL_2024_AUCTION
+IPL_P1463,Shashank Singh,Shashank Singh,Homonym group (CHHATTISGARH_PBKS),True,Distinct cricketer disambiguated as CHHATTISGARH_PBKS
+IPL_P1604,Tajinder Singh,T N Dhillon,Raw Tracker CSV 2018,False,Abbreviated tracker name
+IPL_P1633,Tilak Varma,N. Tilak Varma,Official IPLT20 JSON,False,Initial prefix variant
+IPL_P1689,Varun Chakaravarthy,Varun Chakravarthy,Wikipedia / IPLT20,False,Alternate transliteration
+IPL_P1738,Vyshak Vijaykumar,Vijaykumar Vyshak,Wikipedia 2023 / Raw CSV 2023,False,Reversed given/family name order
+IPL_P1738,Vyshak Vijaykumar,Vyshak Vijay Kumar,IPLT20 JSON,False,Spaced compound name
+IPL_P1753,William O'Rourke,Will O'Rourke,Wikipedia 2025,False,Shortened first name
+IPL_P1761,Yarra Prithviraj,Prithvi Raj Yarra,Wikipedia 2020 / 2026,False,Spaced variant
